@@ -1,0 +1,17 @@
+local.dev
+node_modules
+.DS_Store
+docker/.ansible_vault_password
+build/
+.idea/
+.target
+.classpath
+.project
+.settings
+/target/
+dist
+public/mock-jackpot*.json
+
+.env.production
+.env.local
+.env*.local
